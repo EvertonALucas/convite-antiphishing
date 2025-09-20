@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Alerta Anti-Phishing — Convite</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="matrix"></canvas>
+
+<div class="wrap" id="container">
+  <div class="card" role="main" aria-labelledby="titulo" tabindex="0">
+    <h1 id="titulo">Você foi hackeado.</h1>
+    <p class="lead typed">Porque clicou em um link de phishing.</p>
+
+    <div class="message" aria-live="polite">
+<strong>O que aconteceu:</strong>
+Um link malicioso foi clicado e simulamos o resultado para chamar atenção.
+
+<strong>Por que isso importa:</strong>
+A engenharia social é a forma mais eficiente para invasões. Gestores com conhecimento reduzem risco para a organização.
+
+<strong>Convite:</strong>
+Participe da Reunião de Alinhamento Anti-Phishing:
+→ <strong>10/10/2025</strong> às <strong>15:00</strong>, Sala de Reuniões — 7º andar.
+    </div>
+
+    <div class="btn-row">
+      <button class="btn" id="joinBtn" title="Abrir detalhes da reunião e entrar em tela cheia">Quero participar / Saber mais</button>
+      <div class="note">Ou clique em qualquer lugar da página para exibir em tela cheia.</div>
+    </div>
+
+    <footer>
+      * Esta página é uma simulação educativa. Não é um ataque real. Substitua o link da reunião no script.
+    </footer>
+  </div>
+</div>
+
+<div class="hint" id="hint">Clique para tela cheia</div>
+
+<script src="script.js"></script>
+</body>
+</html>
